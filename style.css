@@ -1,0 +1,385 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background-color:#f2f2f2;
+}
+
+/* Header */
+header{
+    background-color:purple;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    font-size:35px;
+}
+
+header p{
+    margin-top:10px;
+}
+
+/* Navigation */
+nav{
+    background-color:#5b1a8f;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+}
+
+nav ul li{
+    padding:15px 20px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+}
+
+nav ul li:hover{
+    background-color:#7b2cbf;
+}
+
+/* Hero Section */
+
+.hero{
+    display:flex;
+    padding:20px;
+    margin:20px;
+    background:white;
+    border:1px solid gray;
+}
+
+.left{
+    width:50%;
+}
+
+.left img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:5px;
+}
+
+.right{
+    width:50%;
+    padding-left:20px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.right h2{
+    color:purple;
+    margin-bottom:15px;
+}
+
+.right p{
+    margin-bottom:10px;
+}
+
+button{
+    padding:10px 20px;
+    background:purple;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#5b1a8f;
+}
+
+/* Common Section */
+
+section{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border:1px solid #ccc;
+}
+
+section h2{
+    text-align:center;
+    color:purple;
+    margin-bottom:15px;
+}
+
+/* Legacy Section */
+
+.legacy-section {
+    display: flex;
+    background: white;
+}
+
+.legacy-left {
+    width: 50%;
+}
+
+.legacy-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px; /* Making it a bit curvy to match the others */
+}
+
+.legacy-right {
+    width: 50%;
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.legacy-right h2 {
+    color: purple;
+    margin-bottom: 10px;
+}
+
+.legacy-right h3 {
+    margin-bottom: 15px;
+}
+
+.legacy-right p {
+    line-height: 1.5;
+}
+
+/* Famous Places */
+
+.cards{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:220px;
+    margin:10px;
+    border:1px solid #ccc;
+    text-align:center;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.img-boundary {
+    display: block;
+    padding: 8px; /* Clean boundary padding */
+}
+
+.card img{
+    width:100%;
+    height:150px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px; /* Curvy image inside boundary */
+}
+
+.card h3{
+    margin: 12px 10px 4px 10px;
+    color:purple;
+    font-size: 18px;
+}
+
+.card p{
+    margin: 0 10px 12px 10px;
+    padding: 0;
+    font-size: 14px;
+    flex-grow: 1;
+}
+
+.card:hover{
+    background:#f9f9f9;
+}
+
+/* Districts */
+
+.district-list{
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:10px;
+    margin-top:20px;
+}
+
+.district-list div{
+    background: purple;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+.district-list div:hover{
+    background: white;
+    color: purple;
+}
+
+/* Location Section */
+
+.location-section {
+    text-align: center;
+}
+
+.location-container {
+    padding: 20px;
+}
+
+.location-text {
+    margin-bottom: 20px;
+}
+
+.map-image {
+    width: 80%;
+    border: 2px solid gray;
+}
+
+/* Language & Culture */
+
+.culture-list{
+    margin-left:30px;
+}
+
+.culture-list li{
+    margin:10px 0;
+}
+
+/* State Symbols */
+
+.symbols{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.symbol{
+    width:220px;
+    margin:10px;
+    border:1px solid #ccc;
+    text-align:center;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.symbol img{
+    width:100%;
+    height:160px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px; /* Curvy image inside boundary */
+}
+
+.symbol h3{
+    margin: 12px 10px 4px 10px;
+    color:purple;
+    font-size: 18px;
+}
+
+.symbol p{
+    margin: 0 10px 12px 10px;
+    padding: 0;
+    font-size: 14px;
+    flex-grow: 1;
+}
+
+.symbol:hover{
+    background:#f9f9f9;
+}
+
+/* Footer */
+
+footer{
+    background:purple;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+}
+
+footer h3{
+    margin-bottom:10px;
+}
+
+footer p{
+    margin:5px;
+}
+
+/* Mobile View */
+
+@media(max-width:768px){
+
+nav ul{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero{
+    flex-direction:column;
+}
+
+.left{
+    width:100%;
+}
+
+.right{
+    width:100%;
+    padding:0;
+    margin-top:20px;
+}
+
+.legacy-section {
+    flex-direction: column;
+}
+
+.legacy-left {
+    width: 100%;
+}
+
+.legacy-right {
+    width: 100%;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.cards{
+    flex-direction:column;
+    align-items:center;
+}
+
+.card{
+    width:90%;
+}
+
+.district-list{
+    grid-template-columns:1fr;
+}
+
+.symbols{
+    flex-direction:column;
+    align-items:center;
+}
+
+.symbol{
+    width:90%;
+}
+
+.map-image {
+    width: 100%;
+}
+
+}
